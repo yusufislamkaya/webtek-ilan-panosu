@@ -101,3 +101,20 @@ footer {
   border-radius: 6px;
   padding: 1rem;
 }
+
+.filtreler {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  align-items: center;
+  margin-bottom: 1rem;
+}
+
+.filtreler input[type="search"],
+.filtreler select {
+  width: auto;
+  min-width: 200px;
+  padding: 0.5rem;
+  border: 1px solid var(--kenarlik);
+  border-radius: 4px;
+}
