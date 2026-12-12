@@ -85,3 +85,19 @@ footer {
   font-size: 0.9rem;
   color: #6b7280;
 }
+
+#ilanlar {
+  list-style: none;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 1rem;
+}
+
+#ilanlar li {
+  background-color: white;
+  border: 1px solid var(--kenarlik);
+  border-left: 4px solid var(--ana);
+  border-radius: 6px;
+  padding: 1rem;
+}
